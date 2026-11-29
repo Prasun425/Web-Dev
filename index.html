@@ -4,6 +4,36 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        h1 { color: #FF3B30; font-family: Georgia, serif;text-decoration: underline; underline-color: #FF3B30; underline-width: 2px; }
+        h2 { color: #FF9500; font-family: "Trebuchet MS", sans-serif; }
+        h3 { color: #FFD60A; font-family: "Courier New", monospace; }
+        h4 { color: #34C759; font-family: Arial, sans-serif; }
+        h5 { color: #00C7BE; font-family: Verdana, sans-serif; }
+        h6 { color: #AF52DE; font-family: "Times New Roman", serif; }
+        .rectangle-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-sizing: border-box;
+            width: 300px;
+            min-height: 120px;
+            margin-top: 20px;
+            padding: 20px;
+            color: #123047;
+            background-color: #DDF4FF;
+            border: 4px solid #0077B6;
+        }
+        .nested-card {
+            box-sizing: border-box;
+            width: 180px;
+            padding: 12px;
+            color: #5B2333;
+            background-color: #FFFFFF;
+            border: 2px solid #E76F51;
+        }
+    </style>
 </head>
 <body>
     <h1>First</h1>
@@ -17,5 +47,8 @@
     <img src="Images/image.png" height="300px" width="300px" alt="Image">
 
 </a>
+    <div class="rectangle-box">
+        <div class="nested-card">Card</div>
+    </div>
 </body>
 </html>
