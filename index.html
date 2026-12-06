@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="shortcut icon" href="./Images/google.png" type="image/x-icon">
     <style>
         h1 { color: #FF3B30; font-family: Georgia, serif;text-decoration: underline; underline-color: #FF3B30; underline-width: 2px; }
         h2 { color: #FF9500; font-family: "Trebuchet MS", sans-serif; }
@@ -33,6 +34,15 @@
             background-color: #FFFFFF;
             border: 2px solid #E76F51;
         }
+        table {
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #333333;
+            padding: 8px 12px;
+            text-align: left;
+        }
     </style>
 </head>
 <body>
@@ -50,5 +60,29 @@
     <div class="rectangle-box">
         <div class="nested-card">Card</div>
     </div>
+    <table>
+        <thead>
+            <tr>
+                <th rowspan="2">S.N.</th>
+                <th colspan="2">Name</th>
+            </tr>
+            <tr>
+                <th>First Name</th>
+                <th>Last Name</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Ava</td>
+                <td>Thompson</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Liam</td>
+                <td>Patel</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 </html>
